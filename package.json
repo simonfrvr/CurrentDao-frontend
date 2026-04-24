@@ -1,0 +1,82 @@
+{
+  "name": "currentdao-frontend",
+  "version": "1.0.0",
+  "description": "Mobile-first CurrentDao wallet experience for Stellar energy trading",
+  "main": "index.js",
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "dependencies": {
+    "@stellar/freighter-api": "^1.6.0",
+    "@stellar/stellar-sdk": "^12.1.0",
+    "@types/node": "^20.11.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "react-scripts": "5.0.1",
+    "typescript": "^5.3.0",
+    "web-vitals": "^3.5.0",
+    "@capacitor/core": "^5.6.0",
+    "@capacitor/android": "^5.6.0",
+    "@capacitor/ios": "^5.6.0",
+    "@capacitor/camera": "^5.6.0",
+    "@capacitor/geolocation": "^5.6.0",
+    "@capacitor/haptics": "^5.6.0",
+    "@capacitor/local-authentication": "^5.6.0",
+    "@capacitor/app": "^5.6.0",
+    "@capacitor/splash-screen": "^5.6.0",
+    "@capacitor/status-bar": "^5.6.0",
+    "qr-scanner": "^1.4.2",
+    "@types/qr-scanner": "^1.4.2",
+    "react-qr-scanner": "^1.0.0-alpha.1",
+    "react-webcam": "^7.1.1",
+    "react-fingerprintjs": "^1.1.1",
+    "react-touch": "^0.0.7",
+    "framer-motion": "^11.0.0",
+    "react-gesture": "^4.2.2",
+    "react-swipeable": "^7.0.0",
+    "react-native-web": "^0.19.6",
+    "styled-components": "^6.1.0",
+    "@types/styled-components": "^5.1.34"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^5.6.0",
+    "@testing-library/jest-dom": "^6.4.0",
+    "@testing-library/react": "^14.2.0",
+    "@testing-library/user-event": "^14.5.0"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "keywords": [
+    "stellar",
+    "blockchain",
+    "energy-trading",
+    "mobile",
+    "wallet",
+    "biometric",
+    "qr-code"
+  ],
+  "author": "CurrentDao",
+  "license": "MIT"
+}
